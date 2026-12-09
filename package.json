@@ -1,1 +1,18 @@
-{"name":"the-sungchan-issue","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"firebase":"^11.10.0"},"devDependencies":{"vite":"^6.3.5"}}
+{
+  "name": "the-sungchan-issue",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^11.10.0",
+    "@vercel/blob": "^1.1.1",
+    "jose": "^6.0.11"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
